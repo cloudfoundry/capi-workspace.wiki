@@ -10,7 +10,7 @@
 1. Open terminal
 1. Run 
 ```bash
-bash $(https://raw.githubusercontent.com/cloudfoundry/capi-workspace/master/initial_bootstrap.sh)"
+bash "$(https://raw.githubusercontent.com/cloudfoundry/capi-workspace/master/initial_bootstrap.sh)"
 ``` 
 to install foundational tools like git and brew.
 1. Run 
