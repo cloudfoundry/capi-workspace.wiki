@@ -8,4 +8,5 @@
 1. Change the password to the team workstation password
 1. In the top-left menu, choose “About this mac” and click “Software Updates”. Upgrade to High Sierra.
 1. Open terminal
-1. Run `git clone https://github.com/cloudfoundry/capi-workspace.git`. When prompted, install git via Xcode
+1. Run `bash $(https://raw.githubusercontent.com/cloudfoundry/capi-workspace/master/initial_bootstrap.sh)" to install foundational tools like git and brew.
+1. Run `git clone https://github.com/cloudfoundry/capi-workspace.git`.
